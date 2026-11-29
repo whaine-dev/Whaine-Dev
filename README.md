@@ -39,7 +39,9 @@ Uso este perfil para registrar minha evolução, compartilhar meu aprendizado e 
 
 ## **`💼 Vamos nos conectar`**
 <div>
-  
+  <a href="https://www.instagram.com/whaine_dev/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
   <a href="https://www.linkedin.com/in/whaine-whaine-1a5326408/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"> </a> 
   <a href="mailto:whaine.dev@gmail.com">
