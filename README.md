@@ -89,7 +89,7 @@ Uso este perfil para registrar minha evolução, compartilhar meu aprendizado e 
   <tr>
     <td align="center">
       <a href="https://web.dio.me">
-        <img src="https://assets.dio.me/XZD2d2KF-ts2owyoO30q8mF3MwmMN8_rv84IE7uJA-s/f:webp/h:120/q:80/L3RyYWNrcy9lMDEwZTkyMS00NzMzLTRhMTMtYjAzZS1iODkwNmU4YzRjMjAucG5n" width="90">
+        <img src="https://assets.dio.me/aONt9p1idzUHTHOL2hi37fIPQCgGgjAuwQeJAx96Fdg/f:webp/h:120/q:80/L3RyYWNrcy9iYWRnZS8wZDZjNzZlNy1hYjhkLTQ5NTktYjAxNS0yNDhhYmRlMjMyZGMucG5n" width="90">
       </a>
     </td>
     </td>
