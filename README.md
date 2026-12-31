@@ -23,36 +23,29 @@ Uso este perfil para registrar minha evolução, compartilhar meu aprendizado e 
 
 ## **`Liguegens e Tecnologias`**
 
-<div style="display: inline_block; background:#161B22; padding:8px;border-radius:8px;"><br>
-  <img align="center" alt="whaine-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="whaine-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="whaine-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="whaine-Python" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" /> 
-  <img align="center" alt="whaine-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> 
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
-/>
-  <img align="center" alt="whaine-Python" height="30" width="40" src="assets/rust-original-laranja.svg">
-</div>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,python,mysql,git,figma,c,rust,github,vscode" />
+  </a>
+</p>
 
 ##
 
 ## **`💼 Vamos nos conectar`**
-<div>
+<p align="center">
   <a href="https://www.instagram.com/whaine_dev/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
+  </a>
   <a href="https://www.linkedin.com/in/whaine-whaine-1a5326408/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"> </a> 
   <a href="mailto:whaine.dev@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.chess.com/member/whaine_ofc" target="_blank">
     <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com"></a>
-    <a href="https://www.xbox.com/pt-BR/play/user/Whaineofc" target="_blank">
-  <img src="https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white" alt="Xbox">
-</a>
-
-</div>
+  <a href="https://www.xbox.com/pt-BR/play/user/Whaineofc" target="_blank">
+    <img src="https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white" alt="Xbox">
+  </a>
+</p>
 
 <br>
 
